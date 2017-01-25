@@ -10,3 +10,5 @@ You've made all your changes. Now what?
  6. Create the PR
  7. **@mention** your teammates so they can review, comment or merge. 
  8. Celebrate!
+
+[<< Staying In Sync](https://github.com/CS4398/fishFeeder/wiki/Staying-in-sync)
