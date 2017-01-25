@@ -63,4 +63,4 @@ Let's set up your Git username and email
 
  3. Make sure `origin` is you and `upstream` is CS4398. Yay!
 
-[Next Steps >>](#)
+[Next Steps >>](https://github.com/CS4398/fishFeeder/wiki/Staying-in-sync)
