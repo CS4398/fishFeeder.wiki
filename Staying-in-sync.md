@@ -66,7 +66,7 @@ With that in mind let's prepare to make some changes!
       git push origin new_branch_name
       ```
 
-[<< Getting Setup](https://github.com/CS4398/fishFeeder/wiki/Getting-Setup) [Create a PR >> ](https://github.com/CS4398/fishFeeder/wiki/Create-a-PR)
+[<< Getting Setup](https://github.com/CS4398/fishFeeder/wiki/Getting-Setup) | [Create a PR >> ](https://github.com/CS4398/fishFeeder/wiki/Create-a-PR)
     
 
 
