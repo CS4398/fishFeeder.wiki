@@ -27,6 +27,7 @@ Before you start developing or adding changes make sure you have the latest code
 ### Ch-Ch-Changes
 
 ***NEVER DEVELOP ON THE MASTER BRANCH***
+
 With that in mind let's prepare to make some changes!
  1. **STOP!** Do everything listed above
  2. Create and checkout a new branch (use whatever name you want)
